@@ -1,0 +1,14 @@
+=== Android Build/Signing Toolchain Check ===
+/usr/bin/sh: 59: java: not found
+java: NOT AVAILABLE
+/usr/bin/sh: 59: javac: not found
+javac: NOT AVAILABLE
+/usr/bin/sh: 59: gradle: not found
+gradle: NOT AVAILABLE
+/usr/bin/sh: 59: adb: not found
+adb: NOT AVAILABLE
+/usr/bin/sh: 59: apksigner: not found
+apksigner: NOT AVAILABLE
+keytool: NOT AVAILABLE
+ANDROID_HOME=UNSET
+JAVA_HOME=UNSET

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-15T20:35:24.887Z",
+  "serverDb": {
+    "path": "data/bqqu_smart.sqlite",
+    "sha256": "987698196e06e69ea22809ccd125731e3cad8e64825cdb26f6cbd3a23b5bede6",
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "tableCount": 58
+  },
+  "androidDb": {
+    "path": "android-expo/assets/db/bqqu_smart.sqlite",
+    "sha256": "23de14aaba79cbc5eebf2507f29f1e455c547903afc2a438bebd87d9fe973d07",
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "tableCount": 58
+  },
+  "parity": {
+    "schemasEqual": true,
+    "totalRows": 15621,
+    "rowCountDiffs": 0,
+    "rowContentDiffs": 0
+  },
+  "workflowDefinitions": [
+    {
+      "id": "BQQU-5-TIER-DEFAULT-2026-12",
+      "updated_at": 1797206400000
+    },
+    {
+      "id": "BQQU-ACTIVE-WF-SPEC-1.2",
+      "updated_at": 1797206400000
+    },
+    {
+      "id": "BQQU-POST-CLOSURE-REOPEN-2026",
+      "updated_at": 1797206400000
+    }
+  ]
+}

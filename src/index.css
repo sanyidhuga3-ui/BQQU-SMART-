@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+:root {
+  --bqqu-font-display: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bqqu-font-sans: 'DM Sans', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bqqu-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --bqqu-navy: #0F2942;
+  --bqqu-navy-hover: #163A5C;
+  --bqqu-forest: #15803D;
+  --bqqu-forest-hover: #166534;
+  --bqqu-surface: #FFFFFF;
+  --bqqu-canvas: #F8FAFC;
+  --bqqu-border: #E2E8F0;
+  --bqqu-border-strong: #CBD5E1;
+
+  --bqqu-text-primary: #0F172A;
+  --bqqu-text-secondary: #334155;
+  --bqqu-text-muted: #64748B;
+  --bqqu-focus: #15803D;
+  --bqqu-danger: #B91C1C;
+  --bqqu-warning: #B45309;
+  --bqqu-info: #1D4ED8;
+  --bqqu-radius-control: 0.5rem;
+  --bqqu-radius-card: 0.75rem;
+  --bqqu-radius-panel: 1rem;
+
+  --bqqu-shadow-card: 0 1px 2px rgba(15, 41, 66, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --bqqu-shadow-modal: 0 20px 25px -5px rgba(15, 41, 66, 0.14), 0 8px 10px -6px rgba(15, 23, 42, 0.08);
+  --bqqu-shadow-raised: 0 8px 24px rgba(15, 41, 66, 0.10);
+  color-scheme: light;
+}
+
+
+html {
+  font-family: var(--bqqu-font-sans);
+  color: var(--bqqu-text-primary);
+  background-color: var(--bqqu-canvas);
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+html.bqqu-a11y-large-text {
+  font-size: 112.5%;
+}
+
+html.bqqu-a11y-high-contrast {
+  --bqqu-border: #64748B;
+  --bqqu-border-strong: #334155;
+}
+
+html.bqqu-a11y-high-contrast .text-slate-400,
+html.bqqu-a11y-high-contrast .text-slate-500 {
+  color: #334155;
+}
+
+html.bqqu-a11y-high-contrast .border-slate-200 {
+  border-color: #64748B;
+}
+
+html.bqqu-a11y-high-contrast .border-slate-300 {
+  border-color: #334155;
+}
+
+body {
+  box-sizing: border-box;
+  min-width: 320px;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  background: var(--bqqu-canvas);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.leaflet-container img,
+.leaflet-container svg,
+.leaflet-container canvas {
+  max-width: none;
+}
+
+button,
+input,
+select,
+textarea {
+  min-width: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+/* Apply to responsive grids whose controls must shrink before the page scrolls. */
+.bqqu-grid-min-0 > * {
+  min-width: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.bqqu-shell-surface {
+  background: var(--bqqu-surface);
+  border-color: var(--bqqu-border);
+}
+
+.bqqu-interactive {
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease,
+    box-shadow 120ms ease, transform 120ms ease;
+}
+
+.bqqu-interactive:active {
+  transform: translateY(1px);
+}
+
+h1,
+h2,
+h3,
+.bqqu-display {
+  font-family: var(--bqqu-font-display);
+}
+
+.font-mono,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible Skip-to-Content Link */
+.bqqu-skip-link {
+  position: fixed;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  background: var(--bqqu-navy);
+  color: #ffffff;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  box-shadow: var(--bqqu-shadow-modal);
+}
+
+.bqqu-skip-link:focus {
+  left: 0.75rem;
+  outline: 3px solid var(--bqqu-forest);
+  outline-offset: 2px;
+}
+
+/* Guaranteed Keyboard Focus-Visible Ring */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--bqqu-focus);
+  outline-offset: 2px;
+}
+
+html.bqqu-a11y-high-contrast :where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--bqqu-focus);
+  outline-offset: 2px;
+}
+
+/* Mobile & Android Safe Area Padding */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Accessible subtle scrollbars */
+.bqqu-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 transparent;
+}
+
+.bqqu-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.bqqu-scroll::-webkit-scrollbar-thumb {
+  background-color: #CBD5E1;
+  border-radius: 9999px;
+}
+
+/* Keep fixed mobile UI inside the viewport on short landscape devices. */
+@media (max-width: 639px) {
+  .bqqu-mobile-safe-width {
+    max-width: calc(100vw - 1rem);
+  }
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

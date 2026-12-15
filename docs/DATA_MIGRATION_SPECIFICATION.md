@@ -1,0 +1,9 @@
+# Data Migration Specification (`DATA_MIGRATION_SPECIFICATION.md`)
+
+- **Engine**: `migrateAppState(raw, fallbackSeed)` in `src/lib/offlineStorage.ts`.
+- **Pre-Migration Safety Snapshot**: Before altering any legacy payload (`version < CURRENT_SCHEMA_VERSION`), captures an exact backup under `BQQU_SMART_PRE_MIGRATION_SNAPSHOT`.
+- **Sequential Upgrading**: Accepts `v1`, `v2`, `v3`, and `v4` state snapshots and steps cleanly through sequential version normalizations up to `v5` (`CURRENT_SCHEMA_VERSION`).
+- **Additive & Repaired Fields**: Backfills `verificationStatus`, `coordinateQuality`, `geoJsonBoundaries`, `encryptedVaults`, `weatherCache`, `cropCalendarPlans`, `saveRevision`, and `lastAckRevision`; converts legacy document `templateType: 'BRIEF'` to `'ME_BRIEF'`; repairs orphaned `locationId` references to `'loc-oromia'`. On `v4 -> v5`, preserves all existing records, documents, tasks, indicators, locations, and vaults non-destructively while seeding `strategicPlans`, `annualPlans`, `quarterlyPlans`, `monthlyPlans`, `weeklyPlans`, `plannedActivities`, `performanceIndicators`, `monitoringRecords`, `budgetAllocations`, `correctiveActions`, `reportingPeriods`, `reportTemplates`, `reports`, `o4Templates`, and `o4Reports` if absent.
+- **Quarantine & Exception Reporting**: Invalid or malformed non-recoverable entries are isolated in `state.quarantinedRecords` and summarized in `state.migrationReport` (`MigrationExceptionReport`), surfaced in the **Storage & Backup** diagnostics screen.
+- **Auditability**: Appends a `SCHEMA_MIGRATION` entry to `state.auditLog` whenever `version < CURRENT_SCHEMA_VERSION (5)`.
+- **Verified in Unit Tests**: `src/tests/bqqu.test.ts` validates `v1 -> v5` and `v4 -> v5` non-destructive migrations, `BRIEF -> ME_BRIEF` repair, orphan `locationId` repair, quarantine capture, and pre-migration snapshot preservation.

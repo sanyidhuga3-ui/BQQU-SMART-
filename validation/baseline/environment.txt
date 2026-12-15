@@ -1,0 +1,8 @@
+v22.24.0
+10.9.9
+1.4.5
+bqqu-smart@0.0.0 /app/applet
+├── react-is@19.3.1
+└─┬ recharts@3.11.3
+  └── react-is@19.3.1 deduped
+

@@ -1,0 +1,2131 @@
+{
+  "generatedAt": "2026-12-15T18:14:55.773Z",
+  "authoritativeBaselineTotals": {
+    "departmentsCount": 18,
+    "sourceRegisterRows": 3555,
+    "canonicalActivitiesCount": 3256,
+    "duplicateGroupsConfirmed": 264,
+    "redundantRecordsConsolidated": 299,
+    "unresolvedMeasurementUnits": 641,
+    "historicalNonNumericMarkers": 151,
+    "unresolvedDecisionsCount": 11,
+    "activeRuntimeRolesCount": 7,
+    "proposedWorkflowRoleLabelsCount": 8
+  },
+  "sqliteTablesCount": 58,
+  "sqliteTables": [
+    "activities",
+    "activity_duplicate_groups",
+    "activity_revisions",
+    "approvals",
+    "assignments",
+    "audit_events",
+    "budget_allocations",
+    "canonical_activities",
+    "column_registry",
+    "configuration_versions",
+    "corrective_actions",
+    "custom_table_records",
+    "departments",
+    "document_distributions",
+    "document_versions",
+    "documents",
+    "evidence_attachments",
+    "fiscal_periods",
+    "hr_staff",
+    "idempotency_keys",
+    "implementation_records",
+    "indicators",
+    "institutional_decisions",
+    "institutional_departments",
+    "institutional_role_reconciliation",
+    "local_app_state",
+    "local_attachments_meta",
+    "local_migration_ledger",
+    "localization_bundles",
+    "location_boundaries",
+    "locations",
+    "module_hierarchy_map",
+    "module_parents",
+    "monitoring_observations",
+    "notifications",
+    "o4_templates",
+    "offline_sync_batches",
+    "org_units",
+    "organizations",
+    "performance_indicators",
+    "plan_revisions",
+    "plans",
+    "reference_registers",
+    "report_revisions",
+    "report_templates",
+    "reports",
+    "roles",
+    "schema_migrations",
+    "server_metadata",
+    "sessions",
+    "table_registry",
+    "table_schema_migrations",
+    "user_role_grants",
+    "users",
+    "workflow_definitions",
+    "workflow_delegations",
+    "workflow_escalations",
+    "workflow_policy_configs"
+  ],
+  "functionalAreas": [
+    {
+      "id": "FA-01",
+      "name": "Agricultural Development",
+      "ownedModules": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M15"
+      ],
+      "primaryScreens": [
+        "department",
+        "apps",
+        "pm1",
+        "pm2",
+        "pm3",
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m15",
+        "agtools",
+        "locations"
+      ]
+    },
+    {
+      "id": "FA-02",
+      "name": "Planning & Budgeting",
+      "ownedModules": [
+        "M06",
+        "M14"
+      ],
+      "primaryScreens": [
+        "planning",
+        "reports"
+      ]
+    },
+    {
+      "id": "FA-03",
+      "name": "Implementation Monitoring",
+      "ownedModules": [
+        "M02",
+        "M05",
+        "M08",
+        "M14"
+      ],
+      "primaryScreens": [
+        "tasks",
+        "m14",
+        "locations",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "FA-04",
+      "name": "Reporting & Evaluation",
+      "ownedModules": [
+        "M01",
+        "M03",
+        "M04",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "primaryScreens": [
+        "reports",
+        "documents"
+      ]
+    },
+    {
+      "id": "FA-05",
+      "name": "Approval & Governance",
+      "ownedModules": [
+        "M06",
+        "M07",
+        "M15"
+      ],
+      "primaryScreens": [
+        "approvals",
+        "audit",
+        "notifications"
+      ]
+    },
+    {
+      "id": "FA-06",
+      "name": "Administration & Analytics",
+      "ownedModules": [
+        "M14"
+      ],
+      "primaryScreens": [
+        "dashboard",
+        "users",
+        "configuration",
+        "audit",
+        "hr",
+        "locations",
+        "storage",
+        "tables",
+        "profile",
+        "search"
+      ]
+    }
+  ],
+  "parentModules": [
+    {
+      "code": "PM1",
+      "name": "Farmer, Extension and Agricultural Capacity Development",
+      "route": "pm1",
+      "subModules": [
+        "1.1:M01",
+        "1.2:M02",
+        "1.3:M03"
+      ]
+    },
+    {
+      "code": "PM2",
+      "name": "Irrigation Infrastructure, Investment and Water Users Governance",
+      "route": "pm2",
+      "subModules": [
+        "2.1:M05",
+        "2.2:M06",
+        "2.3:M07"
+      ]
+    },
+    {
+      "code": "PM3",
+      "name": "Watershed, Natural Resource Conservation and Forestry Management",
+      "route": "pm3",
+      "subModules": [
+        "3.1:M08",
+        "3.2:M09"
+      ]
+    }
+  ],
+  "primaryDestinations": [
+    {
+      "id": "DEST-01",
+      "label": "Home",
+      "entryRoute": "home",
+      "ownedRoutes": [
+        "home",
+        "department",
+        "notifications",
+        "search",
+        "profile"
+      ]
+    },
+    {
+      "id": "DEST-02",
+      "label": "My Activities",
+      "entryRoute": "apps",
+      "ownedRoutes": [
+        "apps",
+        "pm1",
+        "pm2",
+        "pm3",
+        "m01",
+        "m02",
+        "m03",
+        "m04",
+        "m05",
+        "m06",
+        "m07",
+        "m08",
+        "m09",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m15",
+        "tasks",
+        "agtools"
+      ]
+    },
+    {
+      "id": "DEST-03",
+      "label": "Planning & Reports",
+      "entryRoute": "reports",
+      "ownedRoutes": [
+        "reports",
+        "planning",
+        "documents"
+      ]
+    },
+    {
+      "id": "DEST-04",
+      "label": "Approvals",
+      "entryRoute": "approvals",
+      "ownedRoutes": [
+        "approvals"
+      ]
+    },
+    {
+      "id": "DEST-05",
+      "label": "Performance",
+      "entryRoute": "dashboard",
+      "ownedRoutes": [
+        "dashboard",
+        "m14",
+        "locations"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "serviceId": "SVC-01",
+      "name": "Identity & Authentication",
+      "ownerModule": "server/services/identityAndAuthService.ts",
+      "dataEntities": [
+        "users",
+        "roles",
+        "server_metadata"
+      ]
+    },
+    {
+      "serviceId": "SVC-02",
+      "name": "Sessions & Security",
+      "ownerModule": "server/middleware/auth.ts + server/services/identityAndAuthService.ts",
+      "dataEntities": [
+        "sessions",
+        "server_metadata"
+      ]
+    },
+    {
+      "serviceId": "SVC-03",
+      "name": "Authorization & Organizational Scope",
+      "ownerModule": "server/middleware/auth.ts + src/lib/permissions.ts",
+      "dataEntities": [
+        "roles",
+        "users",
+        "locations",
+        "departments"
+      ]
+    },
+    {
+      "serviceId": "SVC-04",
+      "name": "Organization Hierarchy",
+      "ownerModule": "server/services/organizationAndGeoService.ts",
+      "dataEntities": [
+        "organizations",
+        "departments"
+      ]
+    },
+    {
+      "serviceId": "SVC-05",
+      "name": "Geographic Reference Data",
+      "ownerModule": "server/services/organizationAndGeoService.ts",
+      "dataEntities": [
+        "locations",
+        "location_boundaries"
+      ]
+    },
+    {
+      "serviceId": "SVC-06",
+      "name": "Activity Hierarchy",
+      "ownerModule": "server/services/activityAndPlanningService.ts",
+      "dataEntities": [
+        "activities",
+        "activity_revisions"
+      ]
+    },
+    {
+      "serviceId": "SVC-07",
+      "name": "Planning & Allocation",
+      "ownerModule": "server/services/activityAndPlanningService.ts",
+      "dataEntities": [
+        "plans",
+        "plan_revisions",
+        "assignments"
+      ]
+    },
+    {
+      "serviceId": "SVC-08",
+      "name": "Implementation Monitoring",
+      "ownerModule": "server/services/monitoringAndReportingService.ts",
+      "dataEntities": [
+        "implementation_records",
+        "monitoring_observations"
+      ]
+    },
+    {
+      "serviceId": "SVC-09",
+      "name": "Reporting & Indicators",
+      "ownerModule": "server/services/monitoringAndReportingService.ts",
+      "dataEntities": [
+        "indicators",
+        "reports"
+      ]
+    },
+    {
+      "serviceId": "SVC-10",
+      "name": "Evidence & Attachments",
+      "ownerModule": "server/services/evidenceAndGovernanceService.ts",
+      "dataEntities": [
+        "evidence_attachments"
+      ]
+    },
+    {
+      "serviceId": "SVC-11",
+      "name": "Workflow & Governance",
+      "ownerModule": "server/services/workflowGovernanceService.ts + server/services/evidenceAndGovernanceService.ts + src/lib/workflowEngine.ts",
+      "dataEntities": [
+        "approvals",
+        "documents",
+        "document_versions",
+        "workflow_definitions",
+        "workflow_delegations",
+        "workflow_escalations"
+      ]
+    },
+    {
+      "serviceId": "SVC-12",
+      "name": "Fiscal Calendar",
+      "ownerModule": "server/services/activityAndPlanningService.ts",
+      "dataEntities": [
+        "fiscal_periods"
+      ]
+    },
+    {
+      "serviceId": "SVC-13",
+      "name": "Offline Synchronization",
+      "ownerModule": "server/services/offlineSyncService.ts + src/lib/backendClient.ts",
+      "dataEntities": [
+        "offline_sync_batches",
+        "idempotency_keys",
+        "server_metadata"
+      ]
+    },
+    {
+      "serviceId": "SVC-14",
+      "name": "Audit Events",
+      "ownerModule": "server/services/evidenceAndGovernanceService.ts",
+      "dataEntities": [
+        "audit_events"
+      ]
+    },
+    {
+      "serviceId": "SVC-15",
+      "name": "Notifications",
+      "ownerModule": "server/services/evidenceAndGovernanceService.ts",
+      "dataEntities": [
+        "notifications"
+      ]
+    },
+    {
+      "serviceId": "SVC-16",
+      "name": "Dashboards & Read Models",
+      "ownerModule": "server/services/monitoringAndReportingService.ts",
+      "dataEntities": [
+        "implementation_records",
+        "plans",
+        "assignments",
+        "reports",
+        "indicators",
+        "evidence_attachments"
+      ]
+    },
+    {
+      "serviceId": "SVC-17",
+      "name": "Export Infrastructure",
+      "ownerModule": "server/services/monitoringAndReportingService.ts",
+      "dataEntities": [
+        "implementation_records",
+        "reports",
+        "audit_events"
+      ]
+    },
+    {
+      "serviceId": "SVC-18",
+      "name": "Localization",
+      "ownerModule": "server/services/organizationAndGeoService.ts",
+      "dataEntities": [
+        "organizations",
+        "activities",
+        "locations"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "workflowId": "WF-01",
+      "name": "Operational Field & Store Records (M01–M13)",
+      "entityKind": "RECORD",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-02",
+      "name": "M15 Confidential Safeguard & Grievance Cases",
+      "entityKind": "M15_CASE",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-03",
+      "name": "M14 Performance & M&E Indicators",
+      "entityKind": "INDICATOR",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-04",
+      "name": "Operational Work Tasks & Assignments",
+      "entityKind": "TASK",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-05",
+      "name": "Controlled Documents & Official Dossiers",
+      "entityKind": "DOCUMENT",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-06",
+      "name": "Controlled Geographic Dataset Import & Rollback",
+      "entityKind": "GEO_IMPORT",
+      "sodRequired": false,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-07",
+      "name": "Five-Tier Multi-Horizon Planning Lifecycle",
+      "entityKind": "PLAN",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-08",
+      "name": "Corrective Action Follow-Up Lifecycle",
+      "entityKind": "CORRECTIVE_ACTION",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-09",
+      "name": "Standardized, Institutional & O4 Reporting Lifecycle",
+      "entityKind": "STANDARDIZED_REPORT",
+      "sodRequired": true,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    },
+    {
+      "workflowId": "WF-10",
+      "name": "O4 Dynamic Template Versioning",
+      "entityKind": "O4_TEMPLATE",
+      "sodRequired": false,
+      "policyDefinitionId": "BQQU-ACTIVE-WF-SPEC-1.2"
+    }
+  ],
+  "openDecisionsCount": 11,
+  "roleReconciliationCount": 15,
+  "departmentMatrix": [
+    {
+      "departmentCode": "D01",
+      "departmentName": "Agricultural Extension",
+      "sourceWorksheetName": "Garee Eksteeshinii",
+      "orgUnitId": "org-dept-d01",
+      "mappedLegacyDepartmentId": "dept-ext-gis",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M02",
+      "relationModules": [
+        "M01",
+        "M02",
+        "M03",
+        "M14"
+      ],
+      "openWorkspaceModules": [
+        "M01",
+        "M02",
+        "M03",
+        "M14"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-06"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 291,
+      "canonicalActivitiesCount": 274,
+      "duplicateGroupsConfirmed": 17,
+      "redundantRecordsConsolidated": 17,
+      "unitsRequiringConfirmation": 46,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D02",
+      "departmentName": "Food Technology and Nutrition System",
+      "sourceWorksheetName": "Garee Tech_Nyaata_sirna_Nyataa",
+      "orgUnitId": "org-dept-d02",
+      "mappedLegacyDepartmentId": "dept-crop-prod",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M03",
+      "relationModules": [
+        "M03",
+        "M10",
+        "M13"
+      ],
+      "openWorkspaceModules": [
+        "M03",
+        "M10",
+        "M13"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-04"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 90,
+      "canonicalActivitiesCount": 85,
+      "duplicateGroupsConfirmed": 4,
+      "redundantRecordsConsolidated": 5,
+      "unitsRequiringConfirmation": 19,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D03",
+      "departmentName": "Crop Development and Plant Protection",
+      "sourceWorksheetName": "Garee Misoo_Midhaan fi E_Biqil",
+      "orgUnitId": "org-dept-d03",
+      "mappedLegacyDepartmentId": "dept-crop-prod",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M10",
+      "relationModules": [
+        "M02",
+        "M04",
+        "M10",
+        "M11"
+      ],
+      "openWorkspaceModules": [
+        "M02",
+        "M04",
+        "M10",
+        "M11"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 696,
+      "canonicalActivitiesCount": 572,
+      "duplicateGroupsConfirmed": 105,
+      "redundantRecordsConsolidated": 124,
+      "unitsRequiringConfirmation": 99,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D04",
+      "departmentName": "Agricultural Mechanization and Input Use",
+      "sourceWorksheetName": "Garee Makanayze_itt_F_G_Qonnaa",
+      "orgUnitId": "org-dept-d04",
+      "mappedLegacyDepartmentId": "dept-input-supply",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M04",
+      "relationModules": [
+        "M04",
+        "M10",
+        "M11"
+      ],
+      "openWorkspaceModules": [
+        "M04",
+        "M10",
+        "M11"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [],
+      "functionalAreas": [
+        "FA-01",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 103,
+      "canonicalActivitiesCount": 98,
+      "duplicateGroupsConfirmed": 4,
+      "redundantRecordsConsolidated": 5,
+      "unitsRequiringConfirmation": 25,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D05",
+      "departmentName": "Agribusiness",
+      "sourceWorksheetName": "Garee Agrii Bizinesii",
+      "orgUnitId": "org-dept-d05",
+      "mappedLegacyDepartmentId": "dept-crop-prod",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M11",
+      "relationModules": [
+        "M10",
+        "M11",
+        "M14"
+      ],
+      "openWorkspaceModules": [
+        "M10",
+        "M11",
+        "M14"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-06"
+      ],
+      "primaryReportCategory": "B_CHU_EMPLOYMENT",
+      "sourceRegisterRows": 34,
+      "canonicalActivitiesCount": 33,
+      "duplicateGroupsConfirmed": 1,
+      "redundantRecordsConsolidated": 1,
+      "unitsRequiringConfirmation": 5,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D06",
+      "departmentName": "Rural Job Creation",
+      "sourceWorksheetName": "Garee Carraa Hojii Uummu",
+      "orgUnitId": "org-dept-d06",
+      "mappedLegacyDepartmentId": "dept-food-sec",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M11",
+      "relationModules": [
+        "M03",
+        "M10",
+        "M12",
+        "M14"
+      ],
+      "openWorkspaceModules": [
+        "M03",
+        "M10",
+        "M12",
+        "M14"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-06"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 112,
+      "canonicalActivitiesCount": 109,
+      "duplicateGroupsConfirmed": 3,
+      "redundantRecordsConsolidated": 3,
+      "unitsRequiringConfirmation": 37,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": [
+        "CONFLICT-MAP-01: departments.json sets primaryModule=M11, omitted from DEPARTMENT_MODULE_RELATIONS[D06]=[M03,M10,M12,M14]",
+        "CONFLICT-MAP-02: D06 (Rural Job Creation / Garee Carraa Hojii Uummu) maps primaryReportCategory=A_AG_LAND while D05 (Agribusiness) maps B_CHU_EMPLOYMENT"
+      ]
+    },
+    {
+      "departmentCode": "D07",
+      "departmentName": "Watershed and Forest Development",
+      "sourceWorksheetName": "Garee Misooma Sululaa",
+      "orgUnitId": "org-dept-d07",
+      "mappedLegacyDepartmentId": "dept-forest-nursery",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M08",
+      "relationModules": [
+        "M08",
+        "M09",
+        "M14"
+      ],
+      "openWorkspaceModules": [
+        "M08",
+        "M09",
+        "M14"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM3"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-06"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 505,
+      "canonicalActivitiesCount": 469,
+      "duplicateGroupsConfirmed": 33,
+      "redundantRecordsConsolidated": 36,
+      "unitsRequiringConfirmation": 101,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D08",
+      "departmentName": "Soil Fertility Improvement",
+      "sourceWorksheetName": "Garee Fooya'insa Gabina Biyyee",
+      "orgUnitId": "org-dept-d08",
+      "mappedLegacyDepartmentId": "dept-forest-nursery",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M08",
+      "relationModules": [
+        "M02",
+        "M04",
+        "M08"
+      ],
+      "openWorkspaceModules": [
+        "M02",
+        "M04",
+        "M08"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1",
+        "PM3"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 58,
+      "canonicalActivitiesCount": 55,
+      "duplicateGroupsConfirmed": 3,
+      "redundantRecordsConsolidated": 3,
+      "unitsRequiringConfirmation": 17,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D09",
+      "departmentName": "Food Security",
+      "sourceWorksheetName": "Garee Wabii Nyaataa",
+      "orgUnitId": "org-dept-d09",
+      "mappedLegacyDepartmentId": "dept-food-sec",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M13",
+      "relationModules": [
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "openWorkspaceModules": [
+        "M13",
+        "M14"
+      ],
+      "hasProtectedM15Stream": true,
+      "parentModules": [],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-05",
+        "FA-06"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 55,
+      "canonicalActivitiesCount": 53,
+      "duplicateGroupsConfirmed": 1,
+      "redundantRecordsConsolidated": 2,
+      "unitsRequiringConfirmation": 17,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-02",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": [
+        "ISOLATION-M15: M15 safeguard stream isolated from open departmental KPIs/logs; strictly accessible only to CASE_OFFICER/ADMIN"
+      ]
+    },
+    {
+      "departmentCode": "D10",
+      "departmentName": "Coffee, Tea and Spice Development",
+      "sourceWorksheetName": "Garee Bunaa Fi Shaayii",
+      "orgUnitId": "org-dept-d10",
+      "mappedLegacyDepartmentId": "dept-crop-prod",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M10",
+      "relationModules": [
+        "M02",
+        "M10",
+        "M11"
+      ],
+      "openWorkspaceModules": [
+        "M02",
+        "M10",
+        "M11"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 407,
+      "canonicalActivitiesCount": 364,
+      "duplicateGroupsConfirmed": 39,
+      "redundantRecordsConsolidated": 43,
+      "unitsRequiringConfirmation": 61,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D11",
+      "departmentName": "Livestock Breeding Improvement",
+      "sourceWorksheetName": "Garee Fooya'isa Sanyii Beey",
+      "orgUnitId": "org-dept-d11",
+      "mappedLegacyDepartmentId": "dept-livestock",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M12",
+      "relationModules": [
+        "M02",
+        "M03",
+        "M12"
+      ],
+      "openWorkspaceModules": [
+        "M02",
+        "M03",
+        "M12"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 231,
+      "canonicalActivitiesCount": 211,
+      "duplicateGroupsConfirmed": 19,
+      "redundantRecordsConsolidated": 20,
+      "unitsRequiringConfirmation": 22,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D12",
+      "departmentName": "Livestock Feed Distribution and Credit Facilitation",
+      "sourceWorksheetName": "Gar_Raab_calla gudd_Beey_mi_Liq",
+      "orgUnitId": "org-dept-d12",
+      "mappedLegacyDepartmentId": "dept-livestock",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M12",
+      "relationModules": [
+        "M04",
+        "M12"
+      ],
+      "openWorkspaceModules": [
+        "M04",
+        "M12"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [],
+      "functionalAreas": [
+        "FA-01",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "E_OPERATIONAL_M01_M15",
+      "sourceRegisterRows": 52,
+      "canonicalActivitiesCount": 52,
+      "duplicateGroupsConfirmed": 0,
+      "redundantRecordsConsolidated": 0,
+      "unitsRequiringConfirmation": 21,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D13",
+      "departmentName": "Rangeland Conservation and Livestock Feed",
+      "sourceWorksheetName": "Garee Kunuu_Laf_dhe_Nyaat_beeyl",
+      "orgUnitId": "org-dept-d13",
+      "mappedLegacyDepartmentId": "dept-livestock",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M12",
+      "relationModules": [
+        "M08",
+        "M12"
+      ],
+      "openWorkspaceModules": [
+        "M08",
+        "M12"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM3"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04"
+      ],
+      "primaryReportCategory": "A_AG_LAND",
+      "sourceRegisterRows": 23,
+      "canonicalActivitiesCount": 23,
+      "duplicateGroupsConfirmed": 0,
+      "redundantRecordsConsolidated": 0,
+      "unitsRequiringConfirmation": 8,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D14",
+      "departmentName": "Irrigation Development and Scheme Quality",
+      "sourceWorksheetName": "Garee Jalissii",
+      "orgUnitId": "org-dept-d14",
+      "mappedLegacyDepartmentId": "dept-irr-ws-eng",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M05",
+      "relationModules": [
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "openWorkspaceModules": [
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [
+        "PM2"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "E_OPERATIONAL_M01_M15",
+      "sourceRegisterRows": 106,
+      "canonicalActivitiesCount": 103,
+      "duplicateGroupsConfirmed": 2,
+      "redundantRecordsConsolidated": 3,
+      "unitsRequiringConfirmation": 21,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D15",
+      "departmentName": "Animal Health Services",
+      "sourceWorksheetName": "Garee Ee_Fayy_Beeylada",
+      "orgUnitId": "org-dept-d15",
+      "mappedLegacyDepartmentId": "dept-livestock",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M12",
+      "relationModules": [
+        "M12",
+        "M14"
+      ],
+      "openWorkspaceModules": [
+        "M12",
+        "M14"
+      ],
+      "hasProtectedM15Stream": false,
+      "parentModules": [],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-06"
+      ],
+      "primaryReportCategory": "C_BUDGET_EXPENDITURE",
+      "sourceRegisterRows": 148,
+      "canonicalActivitiesCount": 147,
+      "duplicateGroupsConfirmed": 1,
+      "redundantRecordsConsolidated": 1,
+      "unitsRequiringConfirmation": 15,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": []
+    },
+    {
+      "departmentCode": "D16",
+      "departmentName": "Irrigation Scheme Management and Community Participation",
+      "sourceWorksheetName": "Garee Bul_Iski_Hirm_Uumma",
+      "orgUnitId": "org-dept-d16",
+      "mappedLegacyDepartmentId": "dept-wua-gov",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M07",
+      "relationModules": [
+        "M05",
+        "M07",
+        "M15"
+      ],
+      "openWorkspaceModules": [
+        "M05",
+        "M07"
+      ],
+      "hasProtectedM15Stream": true,
+      "parentModules": [
+        "PM2"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "E_OPERATIONAL_M01_M15",
+      "sourceRegisterRows": 43,
+      "canonicalActivitiesCount": 39,
+      "duplicateGroupsConfirmed": 3,
+      "redundantRecordsConsolidated": 4,
+      "unitsRequiringConfirmation": 11,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-02",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": [
+        "ISOLATION-M15: M15 safeguard stream isolated from open departmental KPIs/logs; strictly accessible only to CASE_OFFICER/ADMIN"
+      ]
+    },
+    {
+      "departmentCode": "D17",
+      "departmentName": "Environmental Protection",
+      "sourceWorksheetName": "Garee Eegumsa Naanno",
+      "orgUnitId": "org-dept-d17",
+      "mappedLegacyDepartmentId": "dept-forest-nursery",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M09",
+      "relationModules": [
+        "M08",
+        "M09",
+        "M15"
+      ],
+      "openWorkspaceModules": [
+        "M08",
+        "M09"
+      ],
+      "hasProtectedM15Stream": true,
+      "parentModules": [
+        "PM3"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-03",
+        "FA-04",
+        "FA-05"
+      ],
+      "primaryReportCategory": "D_CONSOLIDATED",
+      "sourceRegisterRows": 248,
+      "canonicalActivitiesCount": 239,
+      "duplicateGroupsConfirmed": 9,
+      "redundantRecordsConsolidated": 9,
+      "unitsRequiringConfirmation": 52,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-02",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": [
+        "ISOLATION-M15: M15 safeguard stream isolated from open departmental KPIs/logs; strictly accessible only to CASE_OFFICER/ADMIN"
+      ]
+    },
+    {
+      "departmentCode": "D18",
+      "departmentName": "Land Administration and Cadastre",
+      "sourceWorksheetName": "Garee Lafaa",
+      "orgUnitId": "org-dept-d18",
+      "mappedLegacyDepartmentId": "dept-ext-gis",
+      "legacyDepartmentFunctionalArea": "FA-01",
+      "primaryModule": "M01",
+      "relationModules": [
+        "M01",
+        "M02",
+        "M14",
+        "M15"
+      ],
+      "openWorkspaceModules": [
+        "M01",
+        "M02",
+        "M14"
+      ],
+      "hasProtectedM15Stream": true,
+      "parentModules": [
+        "PM1"
+      ],
+      "functionalAreas": [
+        "FA-01",
+        "FA-02",
+        "FA-03",
+        "FA-04",
+        "FA-05",
+        "FA-06"
+      ],
+      "primaryReportCategory": "D_CONSOLIDATED",
+      "sourceRegisterRows": 353,
+      "canonicalActivitiesCount": 330,
+      "duplicateGroupsConfirmed": 20,
+      "redundantRecordsConsolidated": 23,
+      "unitsRequiringConfirmation": 64,
+      "headValidationStatus": "PENDING_DEPARTMENT_HEAD_SIGN_OFF",
+      "workflows": [
+        "WF-01",
+        "WF-02",
+        "WF-03",
+        "WF-04",
+        "WF-05",
+        "WF-06",
+        "WF-07",
+        "WF-08",
+        "WF-09"
+      ],
+      "services": [
+        "SVC-03",
+        "SVC-04",
+        "SVC-05",
+        "SVC-06",
+        "SVC-07",
+        "SVC-08",
+        "SVC-09",
+        "SVC-10",
+        "SVC-11",
+        "SVC-12",
+        "SVC-13",
+        "SVC-14",
+        "SVC-15",
+        "SVC-16",
+        "SVC-17",
+        "SVC-18"
+      ],
+      "databaseEntities": [
+        "institutional_departments",
+        "org_units",
+        "departments",
+        "canonical_activities",
+        "activities",
+        "plans",
+        "plan_revisions",
+        "budget_allocations",
+        "assignments",
+        "implementation_records",
+        "monitoring_observations",
+        "corrective_actions",
+        "indicators",
+        "performance_indicators",
+        "reports",
+        "report_revisions",
+        "documents",
+        "evidence_attachments",
+        "approvals",
+        "audit_events",
+        "notifications"
+      ],
+      "conflictsAndNotes": [
+        "ISOLATION-M15: M15 safeguard stream isolated from open departmental KPIs/logs; strictly accessible only to CASE_OFFICER/ADMIN"
+      ]
+    }
+  ]
+}

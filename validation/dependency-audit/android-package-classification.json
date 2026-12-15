@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 33,
+      "high": 5,
+      "critical": 1,
+      "total": 39
+    },
+    "dependencies": {
+      "prod": 845,
+      "dev": 1,
+      "optional": 12,
+      "peer": 37,
+      "peerOptional": 0,
+      "total": 894
+    }
+  },
+  "highAndCritical": [
+    {
+      "package": "@expo/cli",
+      "severity": "high",
+      "versions": [
+        "0.22.28"
+      ],
+      "matchedNodes": [
+        "node_modules/@expo/cli"
+      ],
+      "fixAvailable": true,
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    },
+    {
+      "package": "@xmldom/xmldom",
+      "severity": "high",
+      "versions": [
+        "0.7.13",
+        "0.9.12"
+      ],
+      "matchedNodes": [
+        "node_modules/@xmldom/xmldom",
+        "node_modules/plist/node_modules/@xmldom/xmldom"
+      ],
+      "fixAvailable": {
+        "name": "expo",
+        "version": "58.1.3",
+        "isSemVerMajor": true
+      },
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    },
+    {
+      "package": "cacache",
+      "severity": "high",
+      "versions": [
+        "18.0.4"
+      ],
+      "matchedNodes": [
+        "node_modules/cacache"
+      ],
+      "fixAvailable": true,
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    },
+    {
+      "package": "image-size",
+      "severity": "high",
+      "versions": [
+        "1.2.1"
+      ],
+      "matchedNodes": [
+        "node_modules/image-size"
+      ],
+      "fixAvailable": true,
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    },
+    {
+      "package": "postcss",
+      "severity": "high",
+      "versions": [
+        "8.4.49"
+      ],
+      "matchedNodes": [
+        "node_modules/postcss"
+      ],
+      "fixAvailable": {
+        "name": "expo",
+        "version": "58.1.3",
+        "isSemVerMajor": true
+      },
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    },
+    {
+      "package": "tar",
+      "severity": "critical",
+      "versions": [
+        "6.2.1"
+      ],
+      "matchedNodes": [
+        "node_modules/tar"
+      ],
+      "fixAvailable": true,
+      "scope": "BUILD_CLI_TOOLING_ONLY"
+    }
+  ]
+}

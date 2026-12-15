@@ -1,0 +1,6 @@
+Android release configuration verification PASSED:
+  - Package: org.bqqu.smart.oromia
+  - Approved permissions only: android.permission.CAMERA, android.permission.INTERNET, android.permission.VIBRATE
+  - Cleartext traffic disabled & backup disabled (AndroidManifest.xml + network_security_config.xml)
+  - Release signing fail-closed guard verified in withLeastPrivilegeAndroid.js + build.gradle
+  - Offline assets present: webapp HTML (8479.2 KB), SQLite DB (22880.0 KB)

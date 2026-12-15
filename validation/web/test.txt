@@ -1,0 +1,139 @@
+
+> bqqu-smart@0.0.0 test
+> vitest run --file-parallelism=false
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/app/applet[39m
+
+(node:4986) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase8UxAndIntegration.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 2323[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 8 — Role Dashboards, Multilingual, Accessibility, Design System & E2E Journey [2m(6)[22m
+     [33m[2m✓[22m[39m 5. Renders unified Planning & Reporting DEST-03 Workspace Flow and Period Tiers without removing 18 department configs[33m 349[2mms[22m[39m
+     [33m[2m✓[22m[39m 6. Executes complete E2E workflow: Activity -> Plan -> Task -> Record -> Evidence -> Report -> Approval (SoD) -> Performance Dashboard[33m 990[2mms[22m[39m
+(node:5002) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/comprehensiveAuditFixes.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 2438[2mms[22m[39m
+   [32m✓[39m Comprehensive End-to-End Audit Fixes Verification [2m(11)[22m
+     [33m[2m✓[22m[39m 1. Enforces brute-force login rate limiting (5 failures -> 429 RATE_LIMITED) and clears on success[33m 497[2mms[22m[39m
+     [33m[2m✓[22m[39m 4. Hardens table queries (passcode redaction, user self-isolation, column validation, rename rollback)[33m 305[2mms[22m[39m
+ [32m✓[39m src/tests/phase5ResponsiveAccessibility.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 69[2mms[22m[39m
+(node:5022) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase6ReportingConsolidation.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 6004[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 6 — Reporting Consolidation, 18 Depts, 294-Col Contract, Evidence Truth & Reconciliation [2m(11)[22m
+     [33m[2m✓[22m[39m 2. Verifies exact 294-column Field Contract Registry cell-for-cell against BQQU_SMART_Approved_18_Department_Reporting_v1.0.xlsx[33m 2041[2mms[22m[39m
+     [33m[2m✓[22m[39m 5. Enforces Server API Reporting Contracts, 409 Immutability, Revisions, Closed Period Locks, SoD & M15 Isolation[33m 893[2mms[22m[39m
+     [33m[2m✓[22m[39m 7. Builds 294-Column 18-Department Excel Workbook & Standardized PDF Export with exact headers and Blank-vs-Zero parity[33m 1304[2mms[22m[39m
+     [33m[2m✓[22m[39m 10. Renders StandardizedReportingWorkspace, ReportingManagementWorkspace, and DashboardView cleanly in SSR[33m 437[2mms[22m[39m
+(node:5030) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase7WorkflowAndGovernance.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 4480[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 7 — Canonical Workflow Engine, Policy Guards, Delegations, Escalations & Immutability [2m(8)[22m
+     [33m[2m✓[22m[39m 3. Enforces explicit transition validation, SoD (author & submitter), justification, and optimistic concurrency via canonical workflow routes[33m 896[2mms[22m[39m
+     [33m[2m✓[22m[39m 4. Verifies Plan, Task, Document, and Indicator workflows + enriched approvals & audit trail logs[33m 992[2mms[22m[39m
+     [33m[2m✓[22m[39m 5. Enforces Admin-only bounded delegations, SoD inheritance, scope bounds, M15 non-escalation, and revocation[33m 923[2mms[22m[39m
+(node:5038) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/productionHardeningAndResilience.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 3607[2mms[22m[39m
+   [32m✓[39m Production Hardening, Security, Sync Resilience, DB Parity & Backup/Restore Verification [2m(9)[22m
+     [33m[2m✓[22m[39m 4. Enforces upload MIME/size/checksum limits, path confinement, and M15 attachment confidentiality[33m 473[2mms[22m[39m
+     [33m[2m✓[22m[39m 6. Verifies zero row-level differences across all 58 tables between server and Android SQLite DBs[33m 993[2mms[22m[39m
+     [33m[2m✓[22m[39m 7. Executes WAL-checkpointed SQLite backup, checksum-tamper rejection, and verified restore drill[33m 556[2mms[22m[39m
+(node:5054) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase3InstitutionalConfig.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 2695[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 3 — Institutional Configuration, Calendar, 5-Scope Enforcement & Reversible Migration [2m(9)[22m
+     [33m[2m✓[22m[39m 3. Enforces user provisioning, effective-dated role grants, session revocation, audit trail, and 7-vs-8 role reconciliation[33m 373[2mms[22m[39m
+     [33m[2m✓[22m[39m 4. Enforces all 5 organizational scopes (INSTITUTION, DEPARTMENT, ORG_UNIT, GEOGRAPHIC, ASSIGNMENT) server-side[33m 1044[2mms[22m[39m
+     [33m[2m✓[22m[39m 9. Runs reversible Phase 3 migration runner (dry-run / apply / rollback) and renders Phase 3 governance screens[33m 692[2mms[22m[39m
+(node:5062) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase5OfflineSyncAndAndroid.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 2560[2mms[22m[39m
+   [32m✓[39m Phase 5 — Android Container Hardening & Canonical Offline Synchronization Engine [2m(10)[22m
+     [33m[2m✓[22m[39m 4. Scenario: Revision conflict (VERSION_CONFLICT) detection & Accept Server / Rebase & Retry resolution[33m 302[2mms[22m[39m
+     [33m[2m✓[22m[39m 8. Scenario: Storage pressure pruning + device restart native LKG recovery + mergeServerPull protection[33m 426[2mms[22m[39m
+(node:5074) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase2Backend.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 2435[2mms[22m[39m
+   [32m✓[39m Phase 2 Modular Monolith Backend, SQLite Schema, RBAC/Scope/SoD, Evidence & Offline Sync [2m(10)[22m
+     [33m[2m✓[22m[39m 3. Enforces first-run claim lock, salted passcode auth, session revocation, token expiry, and BQQU_ADMIN_PASSCODE override[33m 727[2mms[22m[39m
+     [33m[2m✓[22m[39m 5. Enforces Segregation of Duties (creator != verifier/approver), mandatory return comments, and immutable APPROVED lock[33m 301[2mms[22m[39m
+(node:5082) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase2PlanningAndTasks.test.ts [2m([22m[2m30 tests[22m[2m)[22m[33m 1925[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 2 — Planning Hierarchy, Task Repository, Formulas, CAPA, Budget & Notifications (30 Acceptance Tests) [2m(30)[22m
+     [33m[2m✓[22m[39m 20. Backend upsertCorrectiveAction enforces Segregation of Duties (SOD_VIOLATION) against creator self-verification[33m 341[2mms[22m[39m
+     [33m[2m✓[22m[39m 29. SQLite Phase 2 services persist performance indicators, budget allocations (LOCKED 409), and M14 formula locks[33m 464[2mms[22m[39m
+     [33m[2m✓[22m[39m 30. Offline sync /api/v1/sync/push & /pull round-trips PERF_INDICATOR, BUDGET & CORRECTIVE_ACTION into CentralAppState[33m 416[2mms[22m[39m
+(node:5090) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/formsAndTableManagement.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 2043[2mms[22m[39m
+   [32m✓[39m Automated Data-Entry Forms & Universal Table Management (Offline + SQLite Backend) [2m(6)[22m
+     [33m[2m✓[22m[39m 3. Renders AutomatedFormGenerator, TableManagementCentre, and UniversalTableDataExplorer cleanly in SSR[33m 742[2mms[22m[39m
+     [32m✓[39m 5. SQLite Backend v8 Schema, Parameterized DDL/DML API (/api/v1/tables/*), and Integrity Checks [2m(2)[22m
+       [33m[2m✓[22m[39m creates physical SQLite tables, rejects SQL injection & non-ADMIN DDL, adds/renames columns & tables, queries records safely, and rolls back cleanly[33m 660[2mms[22m[39m
+ [32m✓[39m src/tests/standardizedReporting.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 1859[2mms[22m[39m
+   [32m✓[39m Standardized Agricultural Planning & Reporting System (Acceptance Criteria 1–20) [2m(14)[22m
+     [33m[2m✓[22m[39m 12. Live Excel importer parses original Baddannoo .xlsx workbook and generates reconciliation report[33m 710[2mms[22m[39m
+     [33m[2m✓[22m[39m 13–14. Offline multi-sheet Excel (.xlsx) and institutional PDF exports succeed cleanly[33m 836[2mms[22m[39m
+ [32m✓[39m src/tests/bqqu.test.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 1805[2mms[22m[39m
+   [32m✓[39m M4 — Offline Persistence, Genuine Native ACK, Reconciliation, Migration & Key Rotation [2m(6)[22m
+     [33m[2m✓[22m[39m migrates legacy v1-v3 state sequentially, repairs BRIEF/locations, quarantines invalid entries & captures snapshot[33m 762[2mms[22m[39m
+(node:5118) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/phase4PlanningConsolidation.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 1660[2mms[22m[39m
+   [32m✓[39m BQQU SMART Phase 4 — Canonical Planning Consolidation, 18 Depts, Immutability, Migration v4 & Excel Contract [2m(7)[22m
+     [33m[2m✓[22m[39m 4. Enforces API persistence for 5 tiers, canonical linkage, 409 PLAN_IMMUTABLE, revision drafts & offline sync conflict mapping[33m 603[2mms[22m[39m
+(node:5126) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/departmentWorkspaceConsolidation.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 1248[2mms[22m[39m
+   [32m✓[39m Departmental Workspace Consolidation & Background Module Integration [2m(6)[22m
+     [33m[2m✓[22m[39m 2. Renders integrated Command Center workspaces across all 18 departments (D01–D18) with sub-workspaces and honest conflicts[33m 450[2mms[22m[39m
+ [32m✓[39m src/tests/phase4ServiceMapEvidence.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 1026[2mms[22m[39m
+   [32m✓[39m Phase 4 — Service Map & Evidence Center [2m(5)[22m
+     [33m[2m✓[22m[39m renders all Phase 4 ServiceMapEvidenceCenter modes (map, layers, monitoring, evidence, offline_sync)[33m 380[2mms[22m[39m
+(node:5146) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/offlineOnlyConversion.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 956[2mms[22m[39m
+(node:5158) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/moduleConsolidation.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 917[2mms[22m[39m
+   [32m✓[39m BQQU Smart — Operational Module Consolidation (PM1–PM3) [2m(8)[22m
+     [33m[2m✓[22m[39m 7. Runs SQLite v7 migration, backfill, rollback to v6, re-upgrade, and service parent_module_code persistence[33m 491[2mms[22m[39m
+     [33m[2m✓[22m[39m 8. Renders consolidated HomeScreen, DashboardView, ActivityViews directory, and PM1–PM3 workspaces cleanly in SSR[33m 405[2mms[22m[39m
+ [32m✓[39m src/tests/securityP0.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 872[2mms[22m[39m
+   [32m✓[39m Phase P0 — Security, Confidentiality, Auth, Export Bridge & Map Sanitization [2m(8)[22m
+     [33m[2m✓[22m[39m DEF-03: eliminates plaintext M15/HR PII on disk, rejects PLAIN_B64, and selectively unseals by role clearance[33m 413[2mms[22m[39m
+     [33m[2m✓[22m[39m Phase 0: enforces strict jurisdiction scoping across Home, Planning, HR, and M&E views and renders StandardizedReportingWorkspace[33m 308[2mms[22m[39m
+ [32m✓[39m src/tests/phase5RedesignIntegration.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 845[2mms[22m[39m
+   [32m✓[39m Phase 5 — Cross-Experience Journeys, Multilingual UI, Offline-First & Android Bridge [2m(7)[22m
+     [33m[2m✓[22m[39m supports EN, OM, and AM language rendering across Institutional Home Portal and Department Command Center[33m 362[2mms[22m[39m
+ [32m✓[39m src/tests/uiAndNavigation.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 758[2mms[22m[39m
+   [32m✓[39m BQQU Smart v23 — SSR Render Smoke Tests & Role Isolation [2m(2)[22m
+     [33m[2m✓[22m[39m renders App, AppShell, HomeScreen, and DashboardView without errors and hides M15 for Extension Officer[33m 403[2mms[22m[39m
+(node:5194) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ [32m✓[39m src/tests/finalAuditSecurityAndParity.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 705[2mms[22m[39m
+ [32m✓[39m src/tests/phaseBP0002DurableQueue.test.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 526[2mms[22m[39m
+ [32m✓[39m src/tests/phase2DepartmentCommandCenter.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 541[2mms[22m[39m
+ [32m✓[39m src/tests/phase3OperationsBoard.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 223[2mms[22m[39m
+ [32m✓[39m src/tests/phase1HomePortalAndNav.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 221[2mms[22m[39m
+ [32m✓[39m src/tests/oromiaHierarchy.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 225[2mms[22m[39m
+(node:5246) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[90mstderr[2m | src/tests/productionSecurityConfig.test.ts[2m > [22m[2mproduction session signing configuration[2m > [22m[2minitializes and persists a 48-byte instance secret on production server startup when BQQU_SESSION_SECRET is unset
+[22m[39m[startup] BQQU_SESSION_SECRET was not provided; initialized a 48-byte instance signing secret.
+
+ [32m✓[39m src/tests/productionSecurityConfig.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 60[2mms[22m[39m
+ [32m✓[39m src/tests/phase4NavigationSettings.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m src/tests/originPolicy.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m30 passed[39m[22m[90m (30)[39m
+[2m      Tests [22m [1m[32m272 passed[39m[22m[90m (272)[39m
+[2m   Start at [22m 20:33:36
+[2m   Duration [22m 82.16s[2m (tests 61%, import 38%, transform 1%)[22m
+
+[2m    Isolate [22m [33m30 workers spawned[39m[2m · ~248ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~7.18s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+

@@ -1,0 +1,7 @@
+Phase,Name,Acceptance criteria,Required test evidence,Gate
+P1,Institutional Home Portal and Navigation,Five destinations consistent; Home portal implemented; routes and deep links preserved; restricted nav protected,"navigation, role, route, department directory, responsive, focus and offline tests",G1
+P2,Department Command Center,"Department route/context, KPI dictionary, scoped panels, authorized cross-links","D01-D18 scope tests, KPI formula tests, M15/HR negative tests, context continuity",G2
+P3,Operations Board,Canonical task projection and WF-04 transitions; no duplicate task store,"lane projection, SoD, return reason, idempotency, 409 conflict, evidence, offline retry",G3
+P4,Service Map and Evidence Center,Existing GIS/evidence reused; coordinate provenance and confidentiality preserved,"hierarchy, GPS/centroid provenance, marker/pop-up/search/export M15 negatives, offline map",G4
+P5,Integration and System-Wide Validation,Four experiences integrated; five destinations; shared context and domain ownership consistent,"cross-journey E2E, all WF-01..WF-10, offline, responsive, Android, data integrity",G5
+P6,"Audit, Stabilization and Final Acceptance",All mandatory gates evidenced; no unresolved critical/high defects; release decision signed,"full lint/test/build, API/DB/security/accessibility/performance/Android and restore tests",G6

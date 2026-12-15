@@ -1,0 +1,6 @@
+{
+  "name": "BQQU SMART",
+  "description": "Oromia Bureau of Agriculture and Land (BQQU) Institutional Planning, Monitoring, Standardized Reporting, and Field Operations System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

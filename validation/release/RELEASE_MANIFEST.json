@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-15T20:37:00.731048+00:00",
+  "releaseDecision": "BLOCKED \u2014 NOT APPROVED",
+  "package": {
+    "file": "bqqu-smart-production-release.zip",
+    "bytes": 27496063,
+    "sha256": "ce74f0234483ffa3938b3952eff5f9cf4c8f5e56b07417ff547426028786dad6",
+    "entryCount": 276,
+    "zipIntegrityCheck": "ok"
+  },
+  "verifiedArtifacts": {
+    "serverSqliteDb": {
+      "path": "data/bqqu_smart.sqlite",
+      "sha256": "987698196e06e69ea22809ccd125731e3cad8e64825cdb26f6cbd3a23b5bede6",
+      "tables": 58,
+      "rows": 15621
+    },
+    "androidSqliteDb": {
+      "path": "android-expo/assets/db/bqqu_smart.sqlite",
+      "sha256": "23de14aaba79cbc5eebf2507f29f1e455c547903afc2a438bebd87d9fe973d07",
+      "tables": 58,
+      "rows": 15621
+    },
+    "androidOfflineWebHtml": {
+      "path": "android-expo/assets/webapp/index.html",
+      "sha256": "358ccaa18251c22be67d1edb63102ca51041a8d3276a932b14d07e05ff08443c",
+      "bytes": 8682724
+    },
+    "rootLockfile": {
+      "path": "bun.lock",
+      "sha256": "2b6b709f8d8d68cfa78c89a76b3d4f0fcb4d98679b37eabdf7fc52cb0f1b50e8"
+    },
+    "androidLockfile": {
+      "path": "android-expo/package-lock.json",
+      "sha256": "ce27d7aaf2c73c604bb2bae6045aa1361a048baaa7f0849b176ff6237403bbbc"
+    }
+  },
+  "blockingGates": [
+    "BLK-01",
+    "BLK-02",
+    "BLK-03",
+    "BLK-04",
+    "BLK-05"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "executedAt": "2026-12-15T20:35:47.217Z",
+  "sourceDbSha256": "987698196e06e69ea22809ccd125731e3cad8e64825cdb26f6cbd3a23b5bede6",
+  "backupManifest": {
+    "backupSha256": "84918efc250b0eaded9ca6ace26bf258ab97d47825ea436b091d815c7fa789ef",
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "tablesCount": 58,
+    "totalRows": 15621
+  },
+  "tamperChecksumRejected": true,
+  "restoreResult": {
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "tablesCount": 58,
+    "totalRows": 15621,
+    "restoredSha256": "9335721cb656ebc2fda398e58701d142fd3f67577ea333c8ae7da0a441c218aa"
+  }
+}
